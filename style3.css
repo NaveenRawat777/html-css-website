@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+#banner {
+  max-width: 1440px;
+  margin: auto;
+  background-color: #f3f5f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0;
+  gap: 0.5rem;
+  position: relative;
+}
+
+#banner a {
+  text-decoration: none;
+}
+
+#x {
+  position: absolute;
+  right: 1rem;
+}
+
+header {
+  max-width: 1440px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 160px;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container .logo {
+  text-decoration: none;
+  font-weight: 600;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: black;
+  cursor: pointer;
+}
+
+.fa-bars {
+  display: none;
+}
+
+header nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: #6c7275;
+}
+
+.active {
+  color: black;
+}
+
+header .icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+header .icons > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header .icons > div p {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer {
+  max-width: 1440px;
+  margin: auto;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 49px;
+  padding: 0 160px;
+  padding-top: 80px;
+  padding-bottom: 32px;
+}
+
+footer .footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer .footer-top > div {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+footer .footer-top > div a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 24px;
+}
+footer .footer-top > div .pipe {
+  background-color: #6c7275;
+  width: 1px;
+  height: 24px;
+}
+footer .footer-top > div p {
+  color: #e8ecef;
+}
+
+footer .footer-top ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+footer .footer-top ul li a {
+  text-decoration: none;
+  color: #ffff;
+}
+
+footer .footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer .footer-bottom .left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+footer .footer-bottom .left p {
+  color: #e8ecef;
+}
+
+footer .footer-bottom .left > div {
+  display: flex;
+  gap: 28px;
+}
+
+footer .footer-bottom .left > div a {
+  text-decoration: none;
+  color: #ffff;
+}
+
+footer .footer-bottom .right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+/* Media  */
+@media (max-width: 400px) {
+  #banner a {
+    display: none;
+  }
+
+  header {
+    padding: 16px 32px;
+  }
+
+  .fa-bars {
+    display: block;
+  }
+
+  footer {
+    width: 375px;
+    height: 665px;
+    opacity: 1;
+    padding-top: 48px;
+    padding-right: 32px;
+    padding-bottom: 48px;
+    padding-left: 32px;
+    gap: 40px;
+  }
+
+  footer .footer-top {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  footer .footer-top > div {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  footer .footer-top > div .pipe {
+    width: 24px;
+    height: 1px;
+  }
+
+  footer .footer-top ul {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  footer .footer-bottom {
+    flex-direction: column-reverse;
+    border-top: 0.5px solid #6c7275;
+    width: 311px;
+    height: 172px;
+    opacity: 1;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    gap: 32px;
+  }
+
+  footer .footer-bottom .left {
+    width: 311px;
+    height: 68px;
+    opacity: 1;
+    gap: 28px;
+    flex-direction: column-reverse;
+  }
+
+  footer .footer-bottom .left > p {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0%;
+  }
+
+  footer .footer-bottom .left > div a {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0%;
+  }
+}

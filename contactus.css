@@ -1,0 +1,646 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+#banner {
+  max-width: 1440px;
+  margin: auto;
+  background-color: #f3f5f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0;
+  gap: 0.5rem;
+  position: relative;
+}
+
+#banner a {
+  text-decoration: none;
+}
+
+#x {
+  position: absolute;
+  right: 1rem;
+}
+
+header {
+  max-width: 1440px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 160px;
+  align-items: center;
+}
+
+.contact-page #A {
+  color: grey;
+  width: 107;
+  height: 24;
+  gap: 16px;
+  opacity: 1;
+}
+
+#A span {
+  color: black;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container .logo {
+  text-decoration: none;
+  font-weight: 600;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: black;
+  cursor: pointer;
+}
+
+.fa-bars {
+  display: none;
+}
+
+header nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: #6c7275;
+}
+
+.active {
+  color: black;
+}
+
+header .icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+header .icons > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header .icons > div p {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#content .contact-page #A {
+  color: grey;
+  width: 107;
+  height: 24;
+  gap: 16px;
+  opacity: 1;
+  padding: 16px 0;
+}
+
+#A span {
+  color: black;
+}
+
+#content {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 160px;
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+#content .content-container h2 {
+  font-size: 54px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  width: 734px;
+  height: 174px;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 24px;
+  line-height: 58px;
+}
+
+#content .content-container p {
+  width: 834px;
+  height: 78px;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: sans-serif;
+  line-height: 26px;
+  margin-bottom: 24px;
+}
+
+#content .img-container {
+  display: flex;
+}
+
+#content .img-container .left-box {
+  width: 560px;
+  height: 413px;
+}
+
+#content .img-container .left-box img {
+  width: 100%;
+  height: 100%;
+}
+
+#content .img-container .right-box {
+  width: 559px;
+  height: 413px;
+  padding-left: 72px;
+  background-color: #f3f5f7;
+}
+
+#content .img-container .right-box h2 {
+  width: 452px;
+  height: 44px;
+  margin-top: 100px;
+}
+
+#content .img-container .right-box p {
+  width: 452px;
+  height: 104px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+#content .img-container .right-box a {
+  width: 100px;
+  height: 28px;
+  border-bottom: 1px solid black;
+  color: black;
+  text-decoration: none;
+}
+
+#down-content {
+  width: 1120px;
+  height: 648px;
+  gap: 40px;
+  margin-left: 13%;
+}
+
+#down-content > h2 {
+  width: 1120px;
+  height: 44px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -0.4px;
+  text-align: center;
+}
+
+#down-content .cards {
+  display: flex;
+  gap: 24px;
+  width: 1121px;
+  height: 156px;
+  padding-bottom: 24px;
+}
+
+#down-content .cards .card {
+  width: 357px;
+  height: 156px;
+  padding: 2rem;
+  border-radius: 4px;
+  gap: 10px;
+  background-color: #f3f5f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#down-content .cards #card1 h2 {
+  font-weight: 600;
+  color: #6c7275;
+  padding-left: 6rem;
+}
+
+#down-content .cards #card2 h2 {
+  font-weight: 600;
+  color: #6c7275;
+  padding-left: 4rem;
+}
+
+#down-content .cards #card3 h2 {
+  padding-left: 7rem;
+  color: #6c7275;
+}
+
+#down-content .cards .card p {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 26px;
+  padding-left: 4.8rem;
+  width: 293px;
+  height: 52px;
+}
+
+#fill-content {
+  display: flex;
+  margin-top: 24px;
+  justify-content: space-between;
+}
+
+#fill-content .left-box {
+  width: 544px;
+  height: 404px;
+}
+
+#fill-content .left-box p {
+  width: 69px;
+  height: 12px;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 12px;
+  white-space: nowrap;
+  color: #6c7275;
+}
+
+#fill-content .left-box input {
+  width: 544px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid #6c7275;
+  padding-left: 16px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+#fill-content .left-box .message input {
+  width: 544px;
+  height: 140px;
+  margin-top: 12px;
+}
+
+#fill-content .left-box .btn {
+  width: 189px;
+  height: 40px;
+  border-radius: 8px;
+  padding: 6px 40px;
+  background-color: black;
+  color: white;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+#fill-content .right-box {
+  width: 548px;
+  height: 404px;
+  position: relative;
+}
+
+#fill-content .right-box img {
+  width: 100%;
+  height: 100%;
+}
+
+#fill-content .right-box i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 44px;
+}
+
+#features {
+  display: flex;
+  gap: 110px;
+  max-width: 1440px;
+  height: 172px;
+  background-color: #f3f5f7;
+  padding-left: 11rem;
+  padding-top: 4rem;
+  margin-left: 2.3rem;
+}
+
+#features .feature h2 {
+  margin: 8px 0;
+}
+
+footer {
+  max-width: 1440px;
+  margin: auto;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 49px;
+  padding: 0 160px;
+  padding-top: 80px;
+  padding-bottom: 32px;
+}
+
+footer .footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer .footer-top > div {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+footer .footer-top > div a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 24px;
+}
+footer .footer-top > div .pipe {
+  background-color: #6c7275;
+  width: 1px;
+  height: 24px;
+}
+footer .footer-top > div p {
+  color: #e8ecef;
+}
+
+footer .footer-top ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+footer .footer-top ul li a {
+  text-decoration: none;
+  color: #ffff;
+}
+
+footer .footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer .footer-bottom .left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+footer .footer-bottom .left p {
+  color: #e8ecef;
+}
+
+footer .footer-bottom .left > div {
+  display: flex;
+  gap: 28px;
+}
+
+footer .footer-bottom .left > div a {
+  text-decoration: none;
+  color: #ffff;
+}
+
+footer .footer-bottom .right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+/* Media */
+@media (max-width: 400px) {
+  #banner a {
+    display: none;
+  }
+
+  header {
+    padding: 16px 32px;
+  }
+
+  .fa-bars {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+
+  #content {
+    padding: 16px 32px 40px 32px;
+    flex-direction: column;
+  }
+
+  #content .content-container h2 {
+    font-size: 28px;
+    max-width: 311px;
+    max-height: 96px;
+    line-height: 34px;
+    font-weight: 500;
+  }
+
+  #content .content-container p {
+    font-size: 16px;
+    max-height: 182px;
+    max-width: 312px;
+    line-height: 26px;
+    font-weight: 400;
+  }
+
+  .img-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 375px;
+    max-height: 622px;
+  }
+
+  .img-container .left-box {
+    max-width: 311px;
+    max-height: 311px;
+  }
+
+  .img-container .right-box {
+    max-width: 311px;
+    max-height: 311px;
+  }
+
+  .img-container .right-box h2 {
+    max-width: 279px;
+    max-height: 28px;
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 5px;
+  }
+
+  .img-container .right-box p {
+    max-width: 279px;
+    max-height: 88px;
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 56px;
+    padding-right: 36px;
+  }
+
+  .img-container .right-box a {
+    max-width: 100px;
+    max-height: 38px;
+  }
+
+  #down-content {
+    max-width: 376px;
+    max-height: 1363px;
+  }
+
+  #down-content h2 {
+    max-width: 311px;
+    max-height: 38px;
+  }
+
+  #down-content .cards {
+    display: flex;
+    flex-direction: column;
+    max-width: 312px;
+    max-height: 500px;
+    margin-left: -20px;
+  }
+
+  #down-content .cards .card {
+    max-width: 312px;
+    max-height: 156px;
+  }
+
+  #fill-content {
+    max-width: 312px;
+    max-height: 715px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 380px;
+    margin-left: -50px;
+  }
+
+  #fill-content .left-box {
+    padding: 30px;
+  }
+
+  #fill-content .left-box input {
+    max-width: 311px;
+    max-height: 40px;
+  }
+
+  #fill-content .right-box {
+    max-width: 311px;
+    max-height: 311px;
+    margin-left: 30px;
+  }
+
+  #fill-content .right-box img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  #fill-content .right-box i {
+    padding-right: 125px;
+  }
+
+  #features {
+    display: flex;
+    flex-direction: column;
+    margin-top: 650px;
+    max-width: 375px;
+    max-height: 488px;
+    margin-left: -140px;
+    gap: 10px;
+    padding-top: 8px;
+  }
+
+  #features .feature {
+    padding: 40px;
+    background-color: #f3f5f7;
+  }
+
+  footer {
+    width: 375px;
+    height: 665px;
+    opacity: 1;
+    padding-top: 48px;
+    padding-right: 32px;
+    padding-bottom: 48px;
+    padding-left: 32px;
+    gap: 40px;
+    margin-top: 700px;
+  }
+
+  footer .footer-top {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  footer .footer-top > div {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  footer .footer-top > div .pipe {
+    width: 24px;
+    height: 1px;
+  }
+
+  footer .footer-top ul {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  footer .footer-bottom {
+    flex-direction: column-reverse;
+    border-top: 0.5px solid #6c7275;
+    width: 311px;
+    height: 172px;
+    opacity: 1;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    gap: 32px;
+  }
+
+  footer .footer-bottom .left {
+    width: 311px;
+    height: 68px;
+    opacity: 1;
+    gap: 28px;
+    flex-direction: column-reverse;
+  }
+
+  footer .footer-bottom .left > p {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0%;
+  }
+
+  footer .footer-bottom .left > div a {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0%;
+  }
+}
